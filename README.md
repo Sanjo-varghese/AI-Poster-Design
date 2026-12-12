@@ -1,44 +1,18 @@
-# AI Image Generation
+# AI Image Generation Workflow
 
 ## Step 1 — Reference Images
-eg :
-<img width="400" height="450" alt="d220d5144750260d15a7f78906b285fd" src="https://github.com/user-attachments/assets/5e3f964c-ac61-4814-ae72-26a1e8c65b1a" />
 
-* **Collect reference visuals:** Gather the reference design that you're looking for.
+- **Collect reference visuals:** Gather reference designs, logos, and layout examples that match the style you want.
+
+### Example
+
+<img src="https://github.com/user-attachments/assets/5e3f964c-ac61-4814-ae72-26a1e8c65b1a" alt="Reference image example" width="400" height="450" />
+
+---
 
 ## Step 2 — Prompting & Detailing
-* **Build the prompt:** Focus on **Prompt Architecture and Detail**.
 
-```I need to create Travel Agency Advertisement Design for meta ads  ad i have attached logo on it for reference ,i have attached images, Same Design must be, change the  logo , location - Kerala  phone numbee 888999889```
+- **Build the prompt:** Focus on **prompt architecture and detail**, specifying layout consistency, brand replacements, and target platform constraints.
 
-## Step 3 — Critique & Refine
-* **Run an audit:** Review your work using an **Audit Checklist**.
-* **Iterate and polish:** **Refine the Images** until they meet your standard.
-
----
-
-## Flyer Analysis - analyse Prompt ( to make as not edited by using Ai) - Copy Prompt
-```Analyze this flyer as a senior graphic designer and art director. Evaluate the design based on:
-* **Visual hierarchy**
-* **Composition and balance**
-* **Typography**
-* **Spacing and alignment**
-* **Color usage**
-* **Image treatment**
-* **Readability**
-* **Overall visual impact**
-
-**Identify the biggest problems** that make the design feel generic or AI-generated, and **give specific recommendations** to improve each one.
-
-> **Note:** Do not redesign it yet. First, explain what needs to be improved.
-```
-
-
----
-
-## Flyer Redesign  (make redesign  as per assessment) - copy prompt  
-```
-Now **redesign the flyer** based on your critique.
-* **Keep all event information accurate**, while improving composition, visual hierarchy, typography, spacing, imagery, and overall art direction.
-* **Make the result feel intentional, polished, and professionally designed** rather than like a generic AI-generated flyer.
-* **Remove unwanted texts.**```
+```text
+I need to create a Travel Agency Advertisement Design for Meta ads. I have attached a logo and images for reference. Keep the same overall design layout, but update the logo, set the location to Kerala, and use the phone number 888999889.
