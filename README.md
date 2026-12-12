@@ -1,8 +1,5 @@
-Here is a clean, proper GitHub `README.md` with clear structure, polished wording, and copy-ready ````` code blocks for every prompt (including a copyable Audit Checklist prompt in Step 3 so the entire workflow is actionable).
 
-Because this reply contains nested code blocks, copy everything inside the outer `````markdown` block below and paste it directly into your `README.md` file:
 
-```markdown
 # AI Image Generation Workflow
 
 A structured, repeatable workflow for generating, auditing, and refining commercial designs using AI without leaving an artificial or generic look.
@@ -38,7 +35,7 @@ I need to create a Travel Agency Advertisement Design for Meta ads. I have attac
 
 **Copy Audit Checklist Prompt:**
 
-```text
+```
 Audit this generated design for production readiness:
 1. Text & Details: Are all names, locations, and phone numbers spelled accurately with no warped characters?
 2. Brand Assets: Is the attached logo placed cleanly without distortion or clipping?
@@ -80,11 +77,11 @@ Use this prompt immediately after the analysis to generate a clean, agency-grade
 
 **Copy Prompt:**
 
-```text
+```
 Now redesign the flyer based on your critique.
 - Keep all event information accurate while improving composition, visual hierarchy, typography, spacing, imagery, and overall art direction.
 - Make the result feel intentional, polished, and professionally designed rather than like a generic AI-generated flyer.
 - Remove any unwanted or garbled text.
 ```
 
-```
+
