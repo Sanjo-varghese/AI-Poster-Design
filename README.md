@@ -30,7 +30,9 @@ eg :
 
 **Identify the biggest problems** that make the design feel generic or AI-generated, and **give specific recommendations** to improve each one.
 
-> **Note:** Do not redesign it yet. First, explain what needs to be improved.```
+> **Note:** Do not redesign it yet. First, explain what needs to be improved.
+```
+
 
 ---
 
@@ -39,5 +41,4 @@ eg :
 Now **redesign the flyer** based on your critique.
 * **Keep all event information accurate**, while improving composition, visual hierarchy, typography, spacing, imagery, and overall art direction.
 * **Make the result feel intentional, polished, and professionally designed** rather than like a generic AI-generated flyer.
-* **Remove unwanted texts.**
-  ```
+* **Remove unwanted texts.**```
